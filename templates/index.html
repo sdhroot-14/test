@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
     <title>Document</title>
 </head>
+
 <body>
     <div class="wrapper">
         <div class="card">
-            <div class="poster"><img src="image/승우.webp"></div>
+            <div class="poster"><img src="{{ url_for('static', filename='images/승우.webp') }}"></div>
             <div class="details">
                 <h1>승우</h1>
                 <h2>개못생김</h2>
@@ -33,17 +35,17 @@
                 <div class="cast">
                     <h3>엽사들...</h3>
                     <ul>
-                        <li><img src="image/승우1.webp">
+                        <li><img src="{{ url_for('static', filename='images/승우1.webp') }}">
                         </li>
-                        <li><img src="image/승우2.webp">
+                        <li><img src="{{ url_for('static', filename='images/승우2.webp') }}">
                         </li>
-                        <li><img src="image/승우3.webp "></li>
+                        <li><img src="{{ url_for('static', filename='images/승우3.webp') }}"></li>
                     </ul>
                 </div>
             </div>
         </div>
         <div class="card">
-            <div class="poster"><img src="image/서윤 엽사3.webp"></div>
+            <div class="poster"><img src="{{ url_for('static', filename='images/서윤 엽사3.webp') }}"></div>
             <div class="details">
                 <h1>서윤</h1>
                 <h2>ROOT 여신</h2>
@@ -62,13 +64,13 @@
                 <div class="cast">
                     <h3>엽사들...</h3>
                     <ul>
-                        <li><img src="image/서윤 엽사2.webp"></li>
+                        <li><img src="{{ url_for('static', filename='images/서윤 엽사2.webp') }}"></li>
                     </ul>
                 </div>
             </div>
         </div>
         <div class="card">
-            <div class="poster"><img src="image/예빈.webp"></div>
+            <div class="poster"><img src="{{ url_for('static', filename='images/예빈.webp') }}"></div>
             <div class="details">
                 <h1>안예빈</h1>
                 <h2>개이쁨</h2>
@@ -87,12 +89,13 @@
                 <div class="cast">
                     <h3>사진들💗</h3>
                     <ul>
-                        <li><img src="image/예빈1.webp"></li>
-                        <li><img src="image/예빈2.png"></li>
+                        <li><img src="{{ url_for('static', filename='images/예빈1.webp') }}"></li>
+                        <li><img src="{{ url_for('static', filename='images/예빈2.png') }}"></li>
                     </ul>
                 </div>
             </div>
         </div>
     </div>
 </body>
+
 </html>
